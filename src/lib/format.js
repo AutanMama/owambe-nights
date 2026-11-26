@@ -2,19 +2,22 @@ const naira = new Intl.NumberFormat('en-NG', { style: 'currency', currency: 'NGN
 
 export const formatPrice = (amount) => naira.format(amount)
 
-const day = new Intl.DateTimeFormat('en-GB', { weekday: 'short' })
-const dayLong = new Intl.DateTimeFormat('en-GB', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' })
-const month = new Intl.DateTimeFormat('en-GB', { month: 'short' })
-const time = new Intl.DateTimeFormat('en-GB', { hour: 'numeric', minute: '2-digit', hour12: true })
+// Events happen in Lagos, so times always show in Lagos time, wherever the visitor is.
+const ZONE = { timeZone: 'Africa/Lagos' }
+const dayNumber = new Intl.DateTimeFormat('en-GB', { ...ZONE, day: 'numeric' })
+const weekday = new Intl.DateTimeFormat('en-GB', { ...ZONE, weekday: 'short' })
+const month = new Intl.DateTimeFormat('en-GB', { ...ZONE, month: 'short' })
+const long = new Intl.DateTimeFormat('en-GB', { ...ZONE, weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' })
+const time = new Intl.DateTimeFormat('en-GB', { ...ZONE, hour: 'numeric', minute: '2-digit', hour12: true })
 
 export function dateParts(iso) {
   const d = new Date(iso)
   return {
-    day: d.getDate(),
-    weekday: day.format(d),
+    day: Number(dayNumber.format(d)),
+    weekday: weekday.format(d),
     month: month.format(d),
-    time: time.format(d).replace(' ', '').toLowerCase(),
-    long: dayLong.format(d),
+    time: time.format(d).replace(/\s/g, '').toLowerCase(),
+    long: long.format(d),
   }
 }
 
