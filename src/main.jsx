@@ -6,12 +6,15 @@ import '@fontsource-variable/hanken-grotesk'
 import './styles/index.css'
 import App from './App'
 import { ThemeProvider } from './context/ThemeContext'
+import { BookingProvider } from './context/BookingContext'
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
     <BrowserRouter>
       <ThemeProvider>
-        <App />
+        <BookingProvider>
+          <App />
+        </BookingProvider>
       </ThemeProvider>
     </BrowserRouter>
   </StrictMode>,
