@@ -5,6 +5,9 @@ import Footer from './components/layout/Footer'
 import ScrollManager from './components/layout/ScrollManager'
 import Home from './pages/Home'
 import Event from './pages/Event'
+import Checkout from './pages/Checkout'
+import Ticket from './pages/Ticket'
+import NotFound from './pages/NotFound'
 
 export default function App() {
   const location = useLocation()
@@ -18,6 +21,9 @@ export default function App() {
             <Routes location={location} key={location.pathname}>
               <Route path="/" element={<Home />} />
               <Route path="/events/:id" element={<Event />} />
+              <Route path="/checkout" element={<Checkout />} />
+              <Route path="/tickets/:id" element={<Ticket />} />
+              <Route path="*" element={<NotFound />} />
             </Routes>
           </AnimatePresence>
         </div>
