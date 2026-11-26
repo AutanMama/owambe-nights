@@ -13,7 +13,7 @@ export default function EventHero({ event }) {
   const d = dateParts(event.date)
 
   return (
-    <section ref={ref} className="relative h-[88svh] min-h-[560px] overflow-hidden">
+    <section ref={ref} className="dark relative h-[88svh] min-h-[560px] overflow-hidden bg-bg text-ink">
       <motion.img
         src={event.image}
         alt=""

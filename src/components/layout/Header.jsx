@@ -27,9 +27,12 @@ export default function Header() {
 
   useMotionValueEvent(scrollY, 'change', (y) => setSolid(y > 40))
 
+  // Over a dark photo hero the transparent header borrows the dark tokens, so it stays readable in light mode.
+  const overHero = !solid && (pathname === '/' || pathname.startsWith('/events/'))
+
   return (
     <motion.header
-      className={`fixed inset-x-0 top-0 z-40 transition-colors duration-300 ${
+      className={`fixed inset-x-0 top-0 z-40 text-ink transition-colors duration-300 ${overHero ? 'dark' : ''} ${
         solid ? 'border-b border-line bg-bg/85 backdrop-blur-md' : 'border-b border-transparent'
       }`}
       initial={{ y: -80 }}

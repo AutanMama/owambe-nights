@@ -15,7 +15,7 @@ export default function Hero() {
   const fade = useTransform(scrollYProgress, [0, 0.7], [1, 0])
 
   return (
-    <section ref={ref} className="relative min-h-[100svh] overflow-hidden">
+    <section ref={ref} className="dark relative min-h-[100svh] overflow-hidden bg-bg text-ink">
       <motion.div
         className="absolute inset-y-0 right-0 w-full md:w-[52%]"
         initial={{ clipPath: 'inset(100% 0 0 0)' }}

@@ -54,6 +54,8 @@ A gold ring with a dot (a spotlight seen from above), beside the wordmark set in
 
 - Real people dressed for the night: gele, aso-ebi, agbada. Crowds and stage light for concerts.
 - Photos go full-bleed or in tall poster crops (4:5). Text on photos always sits on a dark gradient.
+- Photo heroes stay dark in both themes: the section carries the `dark` class, so its tokens switch to the dark set and the night photography reads the same in light mode.
+- QR codes are always near-black on white, whatever the theme, so any scanner at the door can read them.
 
 ## Motion
 
