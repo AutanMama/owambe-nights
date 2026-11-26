@@ -65,12 +65,12 @@ function Table({ table, selected, dimmed, onSelect, onHover }) {
   )
 }
 
-export default function FloorPlan({ tables, selectedId, tierFilter, onSelect }) {
+export default function FloorPlan({ tables, selectedId, tierFilter, onSelect, className = '' }) {
   const [hovered, setHovered] = useState(null)
   const { stage, floor, entrance } = HALL
 
   return (
-    <div className="relative">
+    <div className={`relative ${className}`}>
       <div className="overflow-x-auto rounded-[1.5rem] border border-line bg-bg no-scrollbar">
         <svg viewBox={`0 0 ${HALL.width} ${HALL.height}`} className="block w-full min-w-[640px]" role="group" aria-label="Hall floor plan. Choose a table.">
           <rect x={stage.x} y={stage.y} width={stage.w} height={stage.h} rx="10" className="fill-ink" />

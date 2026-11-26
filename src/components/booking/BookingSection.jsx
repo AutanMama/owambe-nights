@@ -49,8 +49,8 @@ export default function BookingSection({ event }) {
               <TierFilter tables={event.tables} active={tierFilter} onChange={setTierFilter} />
               <Legend />
             </div>
-            <div className="mt-6 grid items-start gap-6 lg:grid-cols-[1fr_340px]">
-              <FloorPlan tables={event.tables} selectedId={selectedTable?.id} tierFilter={tierFilter} onSelect={(t) => booking.toggleTable(event, t)} />
+            <div className="mt-6 grid items-start gap-6 lg:grid-cols-[minmax(0,1fr)_340px]">
+              <FloorPlan className="min-w-0" tables={event.tables} selectedId={selectedTable?.id} tierFilter={tierFilter} onSelect={(t) => booking.toggleTable(event, t)} />
               <div className="lg:sticky lg:top-24">
                 <TablePanel table={selectedTable} onClear={() => selectedTable && booking.toggleTable(event, selectedTable)} />
               </div>
