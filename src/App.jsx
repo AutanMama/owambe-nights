@@ -1,9 +1,26 @@
+import { Route, Routes, useLocation } from 'react-router-dom'
+import { AnimatePresence, MotionConfig } from 'framer-motion'
+import Header from './components/layout/Header'
+import Footer from './components/layout/Footer'
+import ScrollManager from './components/layout/ScrollManager'
+import Home from './pages/Home'
+
 export default function App() {
+  const location = useLocation()
   return (
-    <main className="grid min-h-dvh place-items-center p-6">
-      <h1 className="display text-7xl">
-        Owambe <span className="text-gold-text">Nights</span>
-      </h1>
-    </main>
+    <MotionConfig reducedMotion="user">
+      <div className="flex min-h-dvh flex-col">
+        <Header />
+        <ScrollManager />
+        <div className="flex-1">
+          <AnimatePresence mode="wait">
+            <Routes location={location} key={location.pathname}>
+              <Route path="/" element={<Home />} />
+            </Routes>
+          </AnimatePresence>
+        </div>
+        <Footer />
+      </div>
+    </MotionConfig>
   )
 }
