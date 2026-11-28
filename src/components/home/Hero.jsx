@@ -29,6 +29,7 @@ export default function Hero() {
           style={{ y: photoY, scale: photoScale }}
         />
         <div className="absolute inset-0 bg-gradient-to-t from-bg via-bg/30 to-transparent md:bg-gradient-to-r md:from-bg md:via-bg/10" />
+        <div className="absolute inset-x-0 top-0 h-40 bg-gradient-to-b from-bg/80 to-transparent" />
       </motion.div>
 
       <motion.div className="relative mx-auto flex min-h-[100svh] max-w-7xl flex-col justify-end px-4 pt-28 pb-12 sm:px-8 md:pb-16" style={{ y: titleY, opacity: fade }}>
