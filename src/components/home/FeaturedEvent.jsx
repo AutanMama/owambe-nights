@@ -40,7 +40,7 @@ export default function FeaturedEvent({ event }) {
   return (
     <section ref={ref} className="mx-auto mt-28 grid max-w-7xl items-center gap-10 px-4 sm:px-8 md:mt-40 md:grid-cols-2 md:gap-16">
       <Reveal className="relative aspect-[4/5] overflow-hidden rounded-[2rem]">
-        <motion.img src="/images/look-emerald.webp" alt="" className="absolute inset-0 h-[124%] w-full -translate-y-[12%] object-cover" style={{ y }} />
+        <motion.img src="/images/look-agbada-olive.webp" alt="" className="absolute inset-0 h-[124%] w-full -translate-y-[12%] object-cover" style={{ y }} />
       </Reveal>
 
       <div>

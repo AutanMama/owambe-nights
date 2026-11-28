@@ -188,10 +188,10 @@ export const events = [
 ]
 
 export const LOOKS = [
-  { image: img('look-emerald'), name: 'Emerald iro & buba', note: 'The Gele Ball' },
-  { image: img('gele-ball'), name: 'Olive gele, gold lace', note: 'The Gele Ball' },
-  { image: img('look-red-gele'), name: 'Red beaded gele', note: 'Rooftop Owambe' },
+  { image: img('gele-ball'), name: 'Red gele, coral beads', note: 'The Gele Ball' },
+  { image: img('look-agbada-olive'), name: 'Olive agbada & beads', note: 'The Gele Ball' },
+  { image: img('look-white-agbada'), name: 'White agbada, striped fila', note: 'Rooftop Owambe' },
   { image: img('look-sequin'), name: 'Bronze sequin kaftan', note: 'Confetti' },
-  { image: img('gold-gala'), name: 'Pink & gold headpiece', note: 'The Gold Gala' },
+  { image: img('gold-gala'), name: 'Cream aso-oke, feather fan', note: 'The Gold Gala' },
   { image: img('artist-tobi'), name: 'Fila & white kaftan', note: 'Asoebi Sunday Brunch' },
 ]

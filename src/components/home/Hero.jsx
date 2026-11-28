@@ -24,7 +24,7 @@ export default function Hero() {
       >
         <motion.img
           src="/images/gele-ball.webp"
-          alt="Guest at an owambe in an olive gele and lace"
+          alt="Guest at an owambe in a red gele and coral beads"
           className="size-full object-cover object-[50%_20%]"
           style={{ y: photoY, scale: photoScale }}
         />
